@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Streaks</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+  <div class="header">
+    <button class="add-btn" id="openSheet">+</button>
+    <div id="today" class="date"></div>
+  </div>
+
+  <div id="taskList"></div>
+
+</div>
+
+
+<div class="sheet" id="sheet">
+
+  <div class="sheet-box">
+
+    <h3>Add Task</h3>
+
+    <label>Title</label>
+    <input id="titleInput">
+
+    <label>Target Days (optional)</label>
+    <input id="targetInput" type="number">
+
+    <label>Frequency</label>
+    <select id="freqInput">
+      <option value="daily">Daily</option>
+      <option value="weekly">Weekly</option>
+      <option value="monthly">Monthly</option>
+    </select>
+
+    <button id="createBtn">Create</button>
+
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
